@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "app_id": "Elementary_LS4_Life_Career",
-  "bank_version": "1.0.0",
+  "bank_version": "1.0.1",
   "trial_size": 30,
   "foundation_count": 90,
-  "foundation_sha256": "48a2e5294f264028dd0d8b94609b3d2a536dcd5a043b976fd3779063dc5efdbc",
+  "foundation_sha256": "8aed7befcef0bf6a87e015670eeddb9489df1d2a8ebdfb25d230629aca1cb98e",
   "foundation_sets": [
     "A",
     "B",

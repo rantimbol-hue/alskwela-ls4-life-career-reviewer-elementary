@@ -1,4 +1,4 @@
-// Life and Career Skills stimuli v4.1.1
+// Life and Career Skills stimuli v4.1.2
 // Each display uses the same drawing instructions in the reviewer and PDF.
 globalThis.ls4Figures = (() => {
   const blue = '#19597a';
